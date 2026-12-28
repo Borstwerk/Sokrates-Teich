@@ -1,6 +1,6 @@
 # PAGES.md – Seitenstruktur (Greybox)
 
-Status: **freigegeben und umgesetzt** · Methode: KI-Regeln `greybox`
+Status: **freigegeben und umgesetzt**
 Texte im Detail: [`INHALT.md`](INHALT.md)
 
 ## Übersicht
@@ -178,7 +178,7 @@ Die Spiele-Seite ist in drei Bereiche gegliedert: **Kleine Spiele**, **Knobeln**
 ## 8d. Neue Spielformen (seit Version 1.7)
 
 Leitfrage: Jede Ergänzung soll eine **neue Art zu spielen** bringen, nicht nur ein neues Thema
-(„Novelty Budget“ aus `frontend-design`). Keins der Spiele ist ein Mutismus-Spiel im engeren Sinn.
+(„Novelty Budget“). Keins der Spiele ist ein Mutismus-Spiel im engeren Sinn.
 
 - **Funkelpost** `#spiel-funkelpost` (neuer Bereich **Zu zweit**): Ein Brief in zwei geheimen Hälften
   (Blau, Gelb). Das Gerät wird weitergegeben, jede Person schaut allein. Nur zusammen ist die Lösung
@@ -210,7 +210,7 @@ Ein Inventar-Abenteuer, das die Einzelspiele zu einer Spielwelt verbindet: Gegen
 Spielen (Lampion aus der Werkstatt, Zeichen-Wissen aus Geheime Zeichen und Lichtzeichen, Karte aus dem
 Detektivfall, Schlüssel aus der Truhe, Seil/Brett aus dem Teich-Ingenieur) werden im Rucksack gesammelt
 und an Orten kombiniert (dunkle Höhle → Lampion, Zeichen an der Wand → Code, kaputter Steg → Seil + Brett).
-Vor dem Bau: Orte und Rätselkette als Story-Bible festlegen (`worldbuilding`, `story-bible`).
+Vor dem Bau: Orte und Rätselkette als Story-Bible festlegen.
 
 ## Navigation
 

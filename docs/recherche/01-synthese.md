@@ -1,6 +1,6 @@
 # Recherche-Synthese: Selektiver Mutismus – Grundlage für die Kinder-Webseite
 
-Stand: 2026-10-04 · Methode: KI-Regeln `deep-research` → `source-evaluation` / `claim-verification` → `research-synthesis`
+Stand: 2026-10-04
 Plan: [`00-recherche-plan.md`](00-recherche-plan.md)
 
 > **Wichtige Einschränkung zur Evidenz:** Die Erst-Recherche entstand teilweise aus Suchergebnis-Auszügen.
@@ -167,7 +167,7 @@ sondern einladen („Das kann helfen, wenn dein Bauch kribbelt“).
   Malen.
 - **Vorlesefunktion** anbieten (die Seite spricht, das Kind nicht).
 - **Angst als freundliche, externe Figur** zeigen, nicht als Teil des Kindes. Nicht gruselig.
-- **Ruhige Motion:** beruhigend statt aufregend; Reduced-Motion-Variante (KI-Regeln `motion-design`).
+- **Ruhige Motion:** beruhigend statt aufregend; Reduced-Motion-Variante.
 - **Belohnung für jede Mut-Form**, vom Kind selbst vergeben; nie „nur fürs Sprechen“.
 - **Keine Diagnose-Sprache** im Kinderbereich („Störung“, „krank“); stattdessen „Wenn sich meine Stimme
   versteckt“.
