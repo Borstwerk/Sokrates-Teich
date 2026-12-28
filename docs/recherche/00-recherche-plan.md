@@ -1,7 +1,5 @@
 # Recherche-Plan: Selektiver Mutismus – Grundlage für eine Kinder-Webseite
 
-Methode: KI-Regeln `research-plan` → `deep-research` → `source-evaluation` / `claim-verification` → `research-synthesis`.
-
 ## Hauptfrage
 
 Welche gesicherten Erkenntnisse über selektiven Mutismus (SM) und über kindgerechte, digitale Vermittlung

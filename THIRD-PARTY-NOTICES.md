@@ -22,8 +22,6 @@ Lizenz. Die Schrift darf nicht allein verkauft werden; der Lizenztext muss beili
 
 ## Inspiration und Quellen
 
-- Die Arbeitsweise (Recherche-, Design-, Motion- und Prüf-Schritte) folgt dem Werkzeugkasten
-  [KI-Regeln](https://github.com/Borstwerk/KI-Regeln) (MIT). Es wurden keine Dateien daraus übernommen.
 - Die fachlichen Inhalte beruhen auf öffentlich zugänglichen Quellen, die in
   [`docs/recherche/01-synthese.md`](docs/recherche/01-synthese.md) verlinkt sind. Es wurden keine Texte
   daraus kopiert; die Inhalte sind eigene Zusammenfassungen.

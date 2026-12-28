@@ -1,6 +1,6 @@
 # Recherche: Wege zu Hilfe und Therapie (Deutschland)
 
-Stand: 2026-10-05 · Methode: KI-Regeln `claim-verification` (Primär-/Fachquellen plus ergänzende Fachseiten)
+Stand: 2026-10-05 · geprüft anhand von Primär-/Fachquellen plus ergänzenden Fachseiten
 Grundlage für den Wegweiser `#wegweiser` (Für Erwachsene → Hilfe finden).
 
 > **Einschränkung:** Für den Red-Team-Audit wurden zentrale Versorgungs- und Rechtsclaims zusätzlich direkt

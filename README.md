@@ -189,7 +189,7 @@ Bitte nirgends persönliche Daten von Kindern posten.
 ## Wie das entstanden ist
 
 Die Seite ist als Projekt einer Familie für das eigene Kind entstanden und wurde mit Unterstützung von
-Claude (KI von Anthropic) entwickelt – nach dem Werkzeugkasten [KI-Regeln](https://github.com/Borstwerk/KI-Regeln):
+Claude (KI von Anthropic) entwickelt:
 erst Recherche, dann Designbrief, Greybox, Texte, Umsetzung und Prüfung im Browser.
 Designentscheidungen und Hintergründe: [`docs/`](docs/).
 

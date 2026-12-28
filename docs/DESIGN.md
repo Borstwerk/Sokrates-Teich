@@ -1,11 +1,10 @@
 # DESIGN.md – Sokrates' Teich
 
 Status: **freigegeben und umgesetzt** · Grundlage: [`recherche/01-synthese.md`](recherche/01-synthese.md)
-Methode: KI-Regeln `frontend-design` → `design-system` → `motion-design` (Contract-Ebene)
 
 ---
 
-## 1. Designbrief (`frontend-design`)
+## 1. Designbrief
 
 ### Produkt und Zielgruppe
 
@@ -83,7 +82,7 @@ Aufforderung zu sprechen.** Jede Seite kann sich selbst vorlesen (🔊).
 
 ---
 
-## 2. Designsystem (`design-system`, Entwurf)
+## 2. Designsystem (Entwurf)
 
 ### Farbrollen
 
@@ -138,7 +137,7 @@ Ein bewusst **helles Thema**, kein Dunkelmodus: Die Seite soll wie ein Bilderbuc
 
 ---
 
-## 3. Motion-Grundsätze (`motion-design`, Contract-Ebene)
+## 3. Motion-Grundsätze
 
 Leitidee: **Schildkröten-Tempo.** Bewegung ist ruhig, langsam und erklärt etwas. Nie hektisch, nie blinkend.
 
@@ -199,9 +198,9 @@ füllt sich weiter, weil er die Information trägt.
   Spalten, mobil untereinander. Detektiv-Orte in vier, zwei oder einer Spalte je nach Breite.
 - **Bewegung:** Keine neuen Animationen; die bestehende Ruhig-Einstellung gilt auch für die neuen Gruppen.
 
-### Körper-Update (Oktober 2026) – Review nach KI-Regeln
+### Körper-Update (Oktober 2026) – Review
 
-Geprüft mit `web-design-review`, `visual-verification` und `accessibility-review` (Desktop 1280 px, iPad,
+Geprüft wurden Gestaltung, Darstellung im Browser und Barrierefreiheit (Desktop 1280 px, iPad,
 Handy 375/390 px, Ruhig-Modus, axe-core):
 
 - **Erhalten:** Papier-Hintergrund, kräftige Tinten-Konturen, Andika, Sokrates als durchgehende Figur,

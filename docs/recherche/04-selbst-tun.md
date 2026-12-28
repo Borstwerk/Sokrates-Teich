@@ -1,6 +1,6 @@
 # Recherche: Eltern-Bausteine („Was ihr selbst tun könnt“) und Stimmen-Karte
 
-Stand: 2026-10-05 · Methode: KI-Regeln `claim-verification`; baut auf [01-synthese.md](01-synthese.md) auf.
+Stand: 2026-10-05 · baut auf [01-synthese.md](01-synthese.md) auf.
 
 > **Einschränkung:** Einige Fachseiten (u. a. SMIRA-Handouts, selectivemutismsupport.uk) waren in der
 > Recherche-Umgebung nicht direkt abrufbar; geprüft wurden Suchergebnis-Auszüge und die bereits im Volltext
